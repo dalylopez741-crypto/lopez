@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Galería - Flores Lila</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f8f5fb;
+        }
+        nav {
+            background-color: #6a1b9a;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #e1bee7;
+        }
+        header {
+            background-color: #ab47bc;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+        section {
+            padding: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        h2 {
+            color: #6a1b9a;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .grid img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            border: 3px solid #ab47bc;
+            box-shadow: 0 0 5px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        .grid img:hover {
+            transform: scale(1.05);
+        }
+        footer {
+            background-color: #6a1b9a;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">inicio</a>
+        <a href="Nosotros.html">Nosotros</a>
+        <a href="Servicios.html">Servicios</a>
+        <a href="Contacto.html">Contacto</a>
+        <a href="Galeria.html">Galeria</a>
+        <a href="Calculadora.html">Calculadora</a>
+    </nav>
+
+    <header>
+        <h1>Galería de Flores</h1>
+        <p>Descubre la belleza de nuestras flores naturales🌸</p>
+    </header>
+
+    <section>
+        <h2>Nuestras Flores</h2>
+        <div class="grid">
+            <!-- Imágenes de ejemplo en base64 -->
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAABHNCSVQICAgIfAhkiAAAAAlwSFlzAAAN1wAADdcBQiibeAAAABl0RVh0U29mdHdhcmUAUGFpbnQuTkVUIHYzLjM2qefiJQAAABl0RVh0Q3JlYXRpb24gVGltZQAwOC8wNS8yMGFkLUNy0rAAAABd0RVh0U29mdHdhcmUARnJlZSBDcmVhdGUgVXNlciAxLiAgZm9yIGV4YW1wbGUuAABxS0lEQVR4nO2dX6iUVRjHf3e5zfnB3cSRI0kA6XmhNKmqSWkMqAAiZkqI7SdGZqQUrIJzExsbCxs7Gxg0YQjS6JAgRUzFhYiLi1R4JhQqVKKFUsQ2K3FZ2n3nM+2Z3Hc+M7M7s/nn3Vq+rm+3pO++5/7Pf8/MzMzMzMzM7PzO47n/gJAhP+qAewAAAC4DdB8A2Ar8M2EAsAzB0Au1oBu2gDwOQH4u7z3kAewGfL0F7DxnhYgBPwOfZgQ4RAHkASdwOAH8Kj2D6Z4GQHQm92AvYOGGgX4pL5u1BgA9wPZP9UwF8B+aXgP8t+gI0AL0h9HbAq6Aq1C2wFcBPEP3Ad4M/7zpoQ9FHzC1IHnCMX+2V/F1+iMXP4YtCHr1N1X0KPR4GAB9V4P+hcM+7+kh4AGrIEuBtwO9by4ANyW0Ldsy0G8U+Ae4iPwHfi4AG+NfQj4B7iM/Ae8iPwHHi3kBuOXgP+FeBB6qflsBVwZ/MscBzov7Hw0GB+j/xkANcBvI/1gAQf/cpFZGV5AAJj8H4P1A9M8X4G/j8J/B0n+e3E7+Lxw1xYlZEVxCP0+3Hx5LgDd8F+AE4A5q8s3sI9R8KngP+u9RA9HnV3sffgC8C/gx0BngxQ/AE4C8GPoFvhiJ7Obn6t5G/BGAI/5GvJzpYwnINoGHBh/J8ZMPQ0wGzC8xhuwNgxUQK+B4A/47P8NwP4A8D/BuYAtn+0vVx9n+E6gC/+PYfQzwP8Z4H7C9YnY7+w8y4P8bEAHn8xoB8Z8+fB4oQPOAt7GPfAbwZ/AFcAtp/bvAQk9AA7DN+2V0CfiP1F+B4AG7fP0BzEfiA+qBvAqQDqE6YBmS3x8x//Yw08Ao9/gCw8N9H8R9Ivl9o/0ZcDkB+J9B+D8T6x8jv+uz/CAAAAAElFTkSuQmCC" alt="Flor ejemplo 1">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAABHNCSVQICAgIfAhkiAAAAD1JREFUeJ7twQENAAAAwqD3T20ON6AAAAAAAAAAA4O4nAAEC3eEkAAAAAElFTkSuQmCC" alt="Flor ejemplo 2">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAABHNCSVQICAgIfAhkiAAAAD1JREFUeJ7twQENAAAAwqD3T20ON6AAAAAAAAAAA4O4nAAEC3eEkAAAAAElFTkSuQmCC" alt="Flor ejemplo 3">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAABHNCSVQICAgIfAhkiAAAAD1JREFUeJ7twQENAAAAwqD3T20ON6AAAAAAAAAAA4O4nAAEC3eEkAAAAAElFTkSuQmCC" alt="Flor ejemplo 4">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAABHNCSVQICAgIfAhkiAAAAD1JREFUeJ7twQENAAAAwqD3T20ON6AAAAAAAAAAA4O4nAAEC3eEkAAAAAElFTkSuQmCC" alt="Flor ejemplo 5">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAABHNCSVQICAgIfAhkiAAAAD1JREFUeJ7twQENAAAAwqD3T20ON6AAAAAAAAAAA4O4nAAEC3eEkAAAAAElFTkSuQmCC" alt="Flor ejemplo 6">
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026</p>
+    </footer>
+
+</body>
+</html>
